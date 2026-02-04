@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #FADADD, #FBCFE8);
+    font-family: "JetBrains Mono", sans-serif;
+}
+
+.card {
+    background-color: #FFFFFF;
+    padding: 3rem 2.5rem;
+    border-radius: 2rem;
+    text-align: center;
+    max-width: 420px;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.15);
+    animation: fadeIn 0.8s ease;
+}
+
+h1 {
+    font-size: 2.5rem;
+    color: #FF6F91;
+    margin-bottom: 1rem;
+}
+
+p {
+    font-size: 1.1rem;
+    color: #2E2E2E;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+p span {
+    color: #FF6F91;
+    font-weight: bold;
+}
+
+.heart {
+    font-size: 3rem;
+    animation: pulse 1.2s infinite;
+    margin-bottom: 1.5rem;
+}
+
+.footer {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* animations */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+.decor {
+    position: absolute;
+    width: 240px;      /* было ~160 */
+    height: 240px;
+    background-size: cover;
+    background-position: center;
+    border-radius: 2rem;
+    opacity: 1;
+    filter: blur(0.5px);
+    z-index: 1;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.decor-top-left {
+    top: 6%;
+    left: 6%;
+    background-image: url("img/5ac490081a3627ce6e53ed7a07d6228d.jpg");
+}
+
+.decor-top-right {
+    top: 6%;
+    right: 6%;
+    background-image: url("img/90270ea4d5c6849d09bacc0be223b477.jpg");
+}
+
+.decor-bottom-left {
+    bottom: 6%;
+    left: 6%;
+    background-image: url("img/d319dc08d30f1c61df2639483c18a86a.jpg");
+}
+
+.decor-bottom-right {
+    bottom: 6%;
+    right: 6%;
+    background-image: url("img/73da9ff79fd9fa19603d15163f65ebbf.jpg");
+}
+@media (max-width: 768px) {
+    .decor {
+        width: 90px;
+        height: 90px;
+        opacity: 0.4;
+    }
+}
